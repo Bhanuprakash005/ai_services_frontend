@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://ai-services-xkpq.onrender.com/api/$1"
+    }
+  ]
+}
+
